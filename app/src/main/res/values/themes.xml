@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SaatvikWater" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/foam</item>
+        <item name="android:statusBarColor">@color/foam</item>
+        <item name="android:navigationBarColor">@color/foam</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <style name="Theme.SaatvikWater.Popup" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/ink</item>
+        <item name="android:statusBarColor">@color/ink</item>
+        <item name="android:navigationBarColor">@color/ink</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
